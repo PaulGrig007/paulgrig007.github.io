@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Paul Grigorovitch – Engineering portfolio</title>
+<meta name="claude:search" content="A one-page personal engineering portfolio website for a high school student applying to aerospace internships. It has About me, Skills, Projects and Contact sections, with three project write-ups. Dark graphite and teal theme with an illustrated jet and flight path, like a personal resume site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1117);--ink:light-dark(#12181f,#e8eef0);--sky:#1f2a36;--sky2:#11161d;--mist:light-dark(#eef5f6,#161d25);--acc:#2bc4d9;--mute:light-dark(#4b5862,#a6b3b9);--line:light-dark(#d9e3e6,#26313c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.05;margin:0}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:20px}
+.wrap{max-width:1240px;margin:auto;padding:0 20px}
+.fill{background:light-dark(#e2f7fa,#0f3a40);border-bottom:2px dashed var(--acc);padding:0 3px;border-radius:2px}
+section{padding:72px 0}
+a{color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.note{background:var(--acc);color:#032a30;font-size:14px;text-align:center;padding:8px 16px}
+nav{position:sticky;top:0;z-index:5;background:var(--sky2);color:#fff}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;flex-wrap:wrap}
+nav b{font-family:"Space Grotesk";font-size:18px}
+nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav a{display:block;padding:10px 12px;text-decoration:none;border-radius:6px;font-size:15px}
+nav a:hover,nav a:focus-visible{background:#ffffff22;outline:none}
+</style>
+<div class="note">Draft: add your headshot, project photos and resume link.</div>
+<nav><div class="wrap"><b>Paul Grigorovitch</b>
+<ul><li><a href="#about">About me</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
+
+<style>
+.hero{background:linear-gradient(180deg,var(--sky2),var(--sky));color:#fff;padding:56px 0 0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(36px,6vw,58px)}
+.hero p{font-size:18px;color:#cfe3e8;max-width:34ch}
+.hero .fill{background:#ffffff1a;color:#fff}
+.tag{display:inline-block;background:var(--acc);color:#032a30;font-weight:600;font-size:14px;padding:4px 12px;border-radius:99px;margin-bottom:16px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:8px;font-weight:600;text-decoration:none;margin:8px 8px 0 0}
+.b1{background:var(--acc);color:#032a30}.b2{border:2px solid #fff;color:#fff}
+.hero svg{width:100%;height:auto;display:block}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}}
+</style>
+<header class="hero"><div class="wrap">
+<div style="padding-bottom:48px">
+<span class="tag">Tesla STEM High School · Class of 2028</span>
+<h1>Hi, I'm Paul Grigorovitch.</h1>
+<p>High school junior at Tesla STEM High School. I like designing, building and testing things, from code to robots.</p>
+<a class="btn b1" href="#projects">See my projects</a><a class="btn b2" href="#contact">Contact me</a>
+</div>
+<svg viewBox="0 0 600 420" role="img" aria-label="Illustration of a jet climbing over a grid with a dashed flight path">
+<g stroke="#ffffff22" stroke-width="1">
+<path d="M0 340h600M0 380h600M0 300h600M60 260v160M160 260v160M260 260v160M360 260v160M460 260v160M560 260v160"/></g>
+<circle cx="470" cy="90" r="46" fill="#ffe08a" opacity=".9"/>
+<circle cx="470" cy="90" r="70" fill="#ffe08a" opacity=".15"/>
+<path d="M30 380 C180 360 260 300 330 220 S 450 120 520 140" fill="none" stroke="#2bc4d9" stroke-width="3" stroke-dasharray="10 9"/>
+<g transform="translate(300 230) rotate(-38)">
+<path d="M-70 0 L60 -8 Q86 0 60 8 Z" fill="#fff"/>
+<path d="M-10 -4 L-40 -52 L-22 -52 L22 -5 Z" fill="#e6eef0"/>
+<path d="M-10 4 L-40 52 L-22 52 L22 5 Z" fill="#c3d0d4"/>
+<path d="M-64 -2 L-80 -26 L-68 -26 L-52 -3 Z" fill="#e6eef0"/>
+<circle cx="50" cy="-2" r="3" fill="#1f2a36"/><circle cx="40" cy="-2" r="3" fill="#1f2a36"/><circle cx="30" cy="-2" r="3" fill="#1f2a36"/>
+</g>
+<g font-family="Space Grotesk" font-size="13" fill="#cfe3e8">
+<text x="40" y="404">CAD</text><text x="200" y="404">BUILD</text><text x="350" y="404">TEST</text><text x="505" y="404">FLY</text></g>
+</svg>
+</div></header>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:40px;align-items:start}
+.photo{aspect-ratio:1;border-radius:16px;background:var(--mist);border:2px dashed var(--line);display:grid;place-items:center;color:var(--mute);text-align:center;padding:20px;font-size:14px}
+.about p{max-width:68ch;font-size:17px}
+.facts{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:20px 0 0}
+.facts li{background:var(--mist);border-radius:99px;padding:6px 14px;font-size:14px}
+@media(max-width:700px){.about{grid-template-columns:1fr}.photo{max-width:200px}}
+</style>
+<section id="about"><div class="wrap about">
+<div class="photo">Add a friendly headshot here</div>
+<div>
+<h2>About me</h2>
+<p>I'm a junior at Tesla STEM High School in Redmond, Washington, in the computer science pathway. I like projects where code meets hardware: programming Arduinos, designing parts in Fusion 360, and building and testing competition robots.</p>
+<p>Outside class I captain my VEX Robotics team, serve as a Junior Class Representative in ASB, and mentor incoming freshmen through Link Crew. Last summer I was a Counselor in Training at Camp Zanika Lache. I'm applying to the Honeywell Aerospace high school internship to learn how real aircraft systems are designed, built and tested.</p>
+<ul class="facts"><li>Class of 2028</li><li>GPA 3.95</li><li>VEX Robotics team captain</li></ul>
+</div></div></section>
+
+<style>
+.skills{background:var(--mist)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}
+.card{background:var(--bg);border-radius:14px;padding:22px;border:1px solid var(--line)}
+.card h3{font-size:20px;margin-bottom:12px;color:light-dark(var(--sky),#6fd6e6)}
+.card ul{margin:0;padding-left:18px}
+.card li{margin:4px 0}
+</style>
+<section id="skills" class="skills"><div class="wrap">
+<h2>Skills</h2>
+<div class="grid" id="sk"></div>
+</div></section>
+
+<style>
+.proj{display:grid;gap:20px}
+.pc{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:24px;border:1px solid var(--line);border-radius:16px;padding:22px;align-items:start}
+.pic{aspect-ratio:4/3;border-radius:12px;border:2px dashed var(--line);background:linear-gradient(135deg,var(--mist),transparent);display:grid;place-items:center;color:var(--mute);font-size:13px;text-align:center;padding:12px}
+.pc h3{font-size:22px;margin-bottom:6px}
+.yr{color:var(--mute);font-size:14px;margin-bottom:10px}
+.pc ul{margin:0;padding-left:18px}
+.pc li{margin:4px 0}
+.big{display:inline-block;background:var(--acc);color:#032a30;font-family:"Space Grotesk";font-weight:700;font-size:22px;padding:2px 12px;border-radius:8px;margin:12px 8px 0 0}
+.big small{font:600 13px Inter,sans-serif;margin-left:6px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.tags span{background:var(--mist);border-radius:99px;padding:3px 10px;font-size:13px}
+@media(max-width:640px){.pc{grid-template-columns:1fr}}
+</style>
+<section id="projects"><div class="wrap">
+<h2>Projects</h2>
+<div class="proj" id="pj"></div>
+</div></section>
+
+<style>
+.contact{background:var(--sky2);color:#fff}
+.contact .fill{background:#ffffff1a;color:#fff}
+.rows{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:8px}
+.rows div{background:#ffffff12;border-radius:12px;padding:18px}
+.rows small{display:block;color:#a7bcc2;font-size:13px}
+footer{background:#0b0f14;color:#a7bcc2;font-size:14px;padding:20px 0;text-align:center}
+</style>
+<section id="contact" class="contact"><div class="wrap">
+<h2>Contact</h2>
+<p style="color:#cfe3e8;max-width:60ch">I'd love to hear about internship opportunities. The best way to reach me is by email.</p>
+<div class="rows">
+<div><small>Email</small>paulgrig007@gmail.com</div>
+<div><small>Based in</small>Kirkland, Washington</div>
+<div><small>Resume</small><span class="fill">Link to your resume PDF</span></div>
+</div></div></section>
+<footer>Paul Grigorovitch · Engineering portfolio · 2026</footer>
+
+<script>
+{
+const skills=[
+["CAD and design",["Autodesk Fusion 360","Tinkercad","3D printing"]],
+["Programming",["Python","Java and C++","Arduino","Machine learning (K-Nearest Neighbors)"]],
+["Hands-on",["Assembly and testing","Soldering","Hand and power tools"]],
+["Teamwork",["Problem-solving","Presenting to groups","Technical writing"]]
+];
+document.getElementById('sk').innerHTML=skills.map(([h,l])=>`<div class="card"><h3>${h}</h3><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+const projects=[
+{t:"Breast Cancer Detection",y:"2026",pic:"Add a screenshot of your model's results",pts:["Built a K-Nearest Neighbors machine-learning model in Eclipse to classify breast cancer tumors","Trained and tested it on real hospital data"],big:["96%","accurate on test data"],tags:["Machine learning","K-Nearest Neighbors","Data analysis"]},
+{t:"Robotic Tennis Ball Thrower",y:"2025",pic:"Add a photo of the robot or a Fusion 360 screenshot",pts:["Designed the intake and launch systems in Autodesk Fusion 360","Built and tested 3 prototypes, improving the design each round","Documented the design and presented results to the school's engineering teachers"],big:["4 of 5","balls located, up from 0"],tags:["Fusion 360","Prototyping","Testing"]},
+{t:"Light-Up Star-Lord Mask and Digital Cassette Player",y:"2024",pic:"Add a photo of the mask and player",pts:["Programmed an Arduino to control the brightness of the mask's LED lights","Converted an analog cassette player to digital by adding a microcontroller and speaker inside the original casing"],big:null,tags:["Arduino","Electronics","Soldering"]}
+];
+document.getElementById('pj').innerHTML=projects.map(p=>`<article class="pc"><div class="pic">${p.pic}</div><div><h3>${p.t}</h3><div class="yr">${p.y}</div><ul>${p.pts.map(x=>`<li>${x}</li>`).join('')}</ul>${p.big?`<span class="big">${p.big[0]}<small>${p.big[1]}</small></span>`:''}<div class="tags">${p.tags.map(x=>`<span>${x}</span>`).join('')}</div></div></article>`).join('');
+}
+</script>
+</body>
+</html>
